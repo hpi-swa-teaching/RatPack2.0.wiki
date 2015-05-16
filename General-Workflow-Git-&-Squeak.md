@@ -30,8 +30,9 @@
 	1. git 
 		1. pull
 	2. monticello
-		2.1 open filetree & select project(e.g. RatPack)
-		2.2 load
+		2.1 open filetree
+                2.2 select/open project(e.g. RatPack)
+		2.3 load
 
 ###setup test-runner:
 	1. In squeak image open Apps > Test Auto Runner 
