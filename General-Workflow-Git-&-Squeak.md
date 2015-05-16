@@ -31,7 +31,7 @@
 		1. pull
 	2. monticello
 		2.1 open filetree
-          2.2 select/open project(e.g. RatPack)
+       2.2 select/open project(e.g. RatPack)
 		2.3 load
 
 ###setup test-runner:
