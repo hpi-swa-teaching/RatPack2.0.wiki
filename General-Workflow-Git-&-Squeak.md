@@ -15,6 +15,11 @@
 		4.1.2 navigate & select "name"/packages
 		4.2 open filetree//... and load project(e.g. RatPack)
 	
+###setup test-runner:
+	1. In squeak image open Apps > Test Auto Runner 
+		1.1 select all project-files
+		1.2 select testing-class(e.g. RatPack-Testing)
+		1.3 add
 	
 ###commit changes:
 	1. Monticello browser
@@ -33,12 +38,6 @@
 		2.1 open filetree
         2.2 select/open project(e.g. RatPack)
 		2.3 load
-
-###setup test-runner:
-	1. In squeak image open Apps > Test Auto Runner 
-		1.1 select all project-files
-		1.2 select testing-class(e.g. RatPack-Testing)
-		1.3 add
 
 ###change branche:
         1. change branch in git
