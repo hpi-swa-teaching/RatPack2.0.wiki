@@ -39,3 +39,10 @@
 		1.1 select all project-files
 		1.2 select testing-class(e.g. RatPack-Testing)
 		1.3 add
+
+###change branche:
+1. change branch in git
+2. open Montecillo
+2.1 select ratpack
+2.2 open filetree
+2.3 load
