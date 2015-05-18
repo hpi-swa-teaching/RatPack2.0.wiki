@@ -41,8 +41,8 @@
 		1.3 add
 
 ###change branche:
-1. 1. change branch in git
-1. 2. open Montecillo
-1. 2.1 select ratpack
-1. 2.2 open filetree
-1. 2.3 load
+        1. change branch in git
+        2. open Montecillo
+             2.1 select ratpack
+             2.2 open filetree
+             2.3 load
