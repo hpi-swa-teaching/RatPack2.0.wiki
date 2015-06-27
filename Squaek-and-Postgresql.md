@@ -5,7 +5,7 @@
  2. get package Cryptography (MD5 class is needed) 
 _http://www.squeaksource.com/Cryptography_
 
- 3. get package PostgresV2
+ 3. get package PostgresV2 (first imageExtensions then PostgresV2)
 _http://www.squeaksource.com/PostgresV2_
 
 
