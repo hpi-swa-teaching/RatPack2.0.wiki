@@ -1,6 +1,6 @@
 
 
-* 1. Setup and run Postgresql server (tested: 9.4 on windows) *
+ 1. Setup and run Postgresql server (tested: 9.4 on windows) 
 
  2. get package Cryptography (MD5 class is needed) 
 _http://www.squeaksource.com/Cryptography_
