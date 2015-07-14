@@ -1,5 +1,5 @@
 ###CRUD Operations as HTTP Methods
-- Create = PUT
+- Create = POST
 - Retrieve = GET
-- Update = POST
+- Update = PUT
 - Delete = DELETE
