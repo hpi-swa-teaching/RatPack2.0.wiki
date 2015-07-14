@@ -15,14 +15,14 @@
 
 
 - every method should look somehow like this:
+```
+methodName
+" ... optional comment ... "
 
-```methodName
-       " ... optional comment ... "
-
-       | foo bar |
-       foo := 0.
+    | foo bar |
+    foo := 0.
     
-       ^ foo
+    ^ foo
 ```
 
     
