@@ -32,7 +32,7 @@
 
         handleRequestForIndex
 
-            <get: /index>
+            <get: '/index'>
             ^ 'Hello World'
 
 Style of a method of a rest API 
