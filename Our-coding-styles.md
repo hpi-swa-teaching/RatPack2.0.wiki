@@ -21,8 +21,9 @@
         methodName
         " ... optional comment ... "
 
-            | foo bar |
+            | foo |
             foo := 0.
+            self bar: foo
     
             ^ foo
 
