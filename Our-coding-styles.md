@@ -25,4 +25,6 @@ methodName
     ^ foo
 ```
 
+Style of a method of a rest API 
+
     
