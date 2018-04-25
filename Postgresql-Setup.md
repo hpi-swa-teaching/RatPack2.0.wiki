@@ -11,6 +11,8 @@ tested with postgresql 10.3
 `initdb --locale en_US.UTF-8 -D '/var/lib/postgres/data'` (replace with your locale if necessary)
 
 `sudo systemctl start postgres`
+If you want postgres to be started on boot:
+`sudo systemctl enable postgres`
 
 Then continue as described in readme in develop branch. Useful resource: https://wiki.archlinux.org/index.php/PostgreSQL
 
