@@ -12,5 +12,5 @@ tested with postgresql 10.3
 
 `sudo systemctl start postgres`
 
-Then continue as described in readme in develop branch.
+Then continue as described in readme in develop branch. Useful resource: https://wiki.archlinux.org/index.php/PostgreSQL
 
