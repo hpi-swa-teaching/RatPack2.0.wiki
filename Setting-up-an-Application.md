@@ -1,13 +1,50 @@
 # Setting up an Application
 
-Man kann im Control-Panel mit Strg-a eine Application auswählen. Dabei stehen die RPApplication und alle ihre Kind-Klassen zur Auswahl. Für eine App wird nun noch ein Name benötigt und ein Port, auf welchem man von außen zugreifen kann. Mit rechts Klick auf die App kann man sich nun alle verfügbaren Funktionen und Shortcuts angucken. Mit Strg-x löscht man die ausgewählte Instanz der App, mit Strg-r löscht man alle Instanzen aller Apps.
+An application needs to be a subclass of `RPApplication`.
+
+To start an app in workspace:
+```
+app := RPExampleApplication new.
+app name: 'Example name'.
+app portNumber: 4567.
+app start.
+```
+
+To stop an app in workspace:
+```
+app stop.
+```
+
+When using `RPControlPanel` (start via `RPControlPanel new openInWorld`):
+- `Ctrl-a` to add a new application (has to be a subclass of `RPApplication`) 
+- `Ctrl-x` to remove an application
+- `Ctrl-r` to remove all applications
+- right-click on an application to see all available actions
 
 # Setting up a Model
 
-Ein Model, welches von unserer App verwendet werden kann, muss von der Klappe RPModel erben. Zusätzlich dazu müssen alle Subclass-Responsebilities von RPModel in der Klasse erfüllt werden. Das sind zum einen die refClass - die Klasse in Squeak, von welcher Objekte gespeichert und nach außen gegeben werden sollen - , die dataTypes - die Datentypen der zuspeichernden Variablen der RefClass - , defaultValues - default Values für die Variablen - und tableName - den Namen der Tabelle in der die Objekte gespeichert werden sollen.
-Ein Model kann man bei einer App mit Strg-n hizufügen und mit Strg-d wieder entfernen. Es können nur die Kindklassen von RPModel als Model hinzugefügt werden.
+1. Create a data class with instance variables 
+2. Create model class (subclass of `RPModel`). It needs the following class methods:
+* `dataTypes` - returns dictionary with data types for instance variables of the data class (this are the attributes of the model)
+* `defaultValues` - returns default values for attributes 
+* `refClass` - returns the data class
+* `tableName` - returns the name of the table where the data is stored
+3. Register the model class (not the data class) at your `RPApplication` subclass:
+```
+app registerModel: ModelClass.
+```
+
+When in `RPControlPanel`:
+- `Ctrl-n` to add a model
+- `Ctrl-d` to remove a model.
 
 # Setting up an Object
 
-Ein Object kann mit Strg-o hizugefügt werden. Es muss dann ein vorhandenes Model ausgewählt werden, auf welchem dies angelegt werden soll und dann kann man die Variablen setzen, standardmäßig die default Values.
-Gelöscht werden kann es mit Strg-i.
+When in workspace:
+```
+app persistObjectBy: aValidJsonString from: ModelClass.
+```
+
+When in `RPControlPanel`:
+- `Ctrl-o` to add an object
+- `Ctrl-i` to remove an object
