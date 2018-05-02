@@ -1,5 +1,6 @@
 
 ## General workflow to setup Models/Classes:
+This is also explained [here](https://github.com/hpi-swa-teaching/RatPack2.0/wiki/Setting-up-an-Application#setting-up-a-model).
 ### setup Class:
            1. The instance variables are the Attributes for the REST Framework
 
