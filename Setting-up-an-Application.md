@@ -23,7 +23,11 @@ When using `RPControlPanel` (start via `RPControlPanel new openInWorld`):
 
 # Setting up a Model
 
-1. Create a data class with instance variables 
+1. Create a data class with instance variables e.g.
+ ```smalltalk
+Object subclass #RPExampleDataClass
+instanceVariableNames: 'title content'
+```
 2. Create model class (subclass of `RPModel`). It needs the following class methods:
 * `dataTypes` - returns dictionary with data types for instance variables of the data class (this are the attributes of the model)
 * `defaultValues` - returns default values for attributes 
