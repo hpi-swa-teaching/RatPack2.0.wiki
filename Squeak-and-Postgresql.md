@@ -10,7 +10,7 @@ _http://www.squeaksource.com/PostgresV2_
 
 
  4. open connection in Squaek with commands
-
+```smalltalk
 args := PGConnectionArgs
 		hostname: 'localhost'
 		portno: port
@@ -21,4 +21,5 @@ args := PGConnectionArgs
 connection := PGConnection new.
 connection connectionArgs: args.
 connection startup.
-connection isConnected 
+connection isConnected
+```
