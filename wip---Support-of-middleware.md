@@ -35,6 +35,8 @@ use Shrimp
 run Rack::Lobster.new
 ``` 
 
+env here is information about the environment, in our case, this would be a reference to the threadlocal dictionary - or a status object or something similar, if we want to refactor this dicitonary at some point. Also, we need to pass the next handler to the middleware. In rack, this is stored in the `app` variable passed to the class at instanziation time.
+
 We should also define each middleware as a class. To support the arguments the class could be generated with a class method `newWith: aDictionary`
 It might be helpful to have an abstract class RPMiddleware which sets subclass responsibility.
 * class>>newWith:
