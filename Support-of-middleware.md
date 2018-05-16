@@ -70,9 +70,9 @@ The first middleware is always the first to be called. It has to call the second
 
 The execution order between pragma middleware and the global middleware might be solved with a symbol in the pragma like: #globalPragma
 
-´´´ smalltalk
+``` smalltalk
 <middleware: #globalMiddleware ,#MiddlewareClass1, #MiddlewareClass2, #...>
-´´´
+```
 
 If #globalMiddleware not specified then execute global middleware before pragma middleware.
 
