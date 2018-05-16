@@ -16,9 +16,10 @@ Sinatra is defining middleware as a normal class. Also the middleware accepts ar
 
 We should also define each middleware by a class. To support the arguments the class could be generated with newWith: aDictionary on ClassSide.
 It might be helpful to have an abstract class RPMiddleware which sets subclass responsibility.
-* newWith
-* argumentNames/keys & dataTypes (to validate argument dictionary)
+* class>>newWith:
+* class>>argumentNames/keys & dataTypes (to validate argument dictionary)
 * 
+
 
 
 
