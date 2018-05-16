@@ -69,7 +69,11 @@ For the pragmas, we guess they have a specified order, so this order should also
 The first middleware is always the first to be called. It has to call the second middleware / the handler, if it decides to not abort request processing. Thus, it's also the last middleware that finishes execution.
 
 The execution order between pragma middleware and the global middleware might be solved with a symbol in the pragma like: #globalPragma
+
+´´´ smalltalk
 <middleware: #globalMiddleware ,#MiddlewareClass1, #MiddlewareClass2, #...>
+´´´
+
 If #globalMiddleware not specified then execute global middleware before pragma middleware.
 
 ## 6. Do we want to support dependencies between middlewares
