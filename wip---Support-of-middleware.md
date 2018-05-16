@@ -12,14 +12,18 @@ Questions:
 4. Should we offer a minimal set of standard middleware. If yes which?
 
 ## 1. How to define middleware
-Sinatra is defining middleware as a normal class. Also the middleware accepts arguments to be customized.
+Sinatra is defining middleware as a normal class. Also the middleware accepts arguments to be customized. 
 
 We should also define each middleware by a class. To support the arguments the class could be generated with newWith: aDictionary on ClassSide.
 It might be helpful to have an abstract class RPMiddleware which sets subclass responsibility.
+* newWith
+* argumentNames/keys & dataTypes (to validate argument dictionary)
+* 
 
 
 
 
 What has to be thought about:
 Order of execution of middleware, if more than one is registered.
+Shall we support dependencies between middleware?
 
