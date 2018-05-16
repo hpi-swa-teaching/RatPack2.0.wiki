@@ -20,7 +20,8 @@ It might be helpful to have an abstract class RPMiddleware which sets subclass r
 * class>>argumentNames/keys & dataTypes (to validate argument dictionary)
 * 
 
-
+## 2. How to limit middleware to specific routes
+In Sinatra the controller self calls the middleware by the keyword **use**
 
 
 
