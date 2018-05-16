@@ -10,6 +10,8 @@ Questions:
 2. How to limit middleware to specific routes
 3. How to insert/remove middleware
 4. Should we offer a minimal set of standard middleware. If yes which?
+5. Order of execution of middleware, if more than one is registered
+6. Do we want to support dependencies between middlewares
 
 ## 1. How to define middleware
 Sinatra is using Rack's middlewares. In Rack, a middleware is a class. It accepts arguments to be customized. See the following example code snippet:
