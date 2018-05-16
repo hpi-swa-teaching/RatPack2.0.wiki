@@ -12,7 +12,28 @@ Questions:
 4. Should we offer a minimal set of standard middleware. If yes which?
 
 ## 1. How to define middleware
-Sinatra is using Rack's middlewares. In Rack, a middleware is a class. It accepts arguments to be customized. 
+Sinatra is using Rack's middlewares. In Rack, a middleware is a class. It accepts arguments to be customized. See the following example code snippet:
+
+```ruby
+# shrimp.rb
+class Shrimp
+  def initialize(app)
+    @app = app       
+  end                
+
+  def call(env)      
+    @app.call(env)   
+  end                
+end                  
+
+# config.ru
+require 'rack'
+require 'rack/lobster'
+require 'shrimp'      
+
+use Shrimp            
+run Rack::Lobster.new
+``` 
 
 We should also define each middleware as a class. To support the arguments the class could be generated with a class method `newWith: aDictionary`
 It might be helpful to have an abstract class RPMiddleware which sets subclass responsibility.
