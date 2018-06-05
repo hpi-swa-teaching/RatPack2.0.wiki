@@ -9,4 +9,4 @@ You can add middleware which is always included in the call chain. Do this by th
 The method #globalMiddleware returns an OrderedCollection with symbols.
 
 # Example
-See testing. There are different Middlewares and Handlers
+See testing. There are different Middlewares and Handlers.
