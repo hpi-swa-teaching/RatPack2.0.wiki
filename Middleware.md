@@ -27,4 +27,4 @@ In each handler, you can specify the middleware that should be used with this ha
 By default, the global middleware will be prepended to this list. You can change this position by adding the key that your application specifies in it's `globalMiddlewareKey` class method. It defaults to `#globalMiddleware`. So, if your pragma is `<middleware: #(#MyMiddleware1 #globalMiddleware #MyMiddleware2) >`, the global middleware will be used between `MyMiddleware1` and `MyMiddleware2`.
 
 ## Example
-See our tests for mor example. We have different middleware for many handlers in RPTestApp.
+See our tests for examples. We have different middleware for many handlers in RPTestApp.
