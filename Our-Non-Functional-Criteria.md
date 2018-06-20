@@ -23,7 +23,7 @@ Asking person if they understand our documentation (RatPack extern)
 -> quality
 
 
-#### enforcing readability of end user code by our code
+#### enforcing readability of end user's code by our code
 -> Design API in a way so that user code is simple and easily understandable
 
 
