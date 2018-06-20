@@ -1,3 +1,7 @@
+#### Continuous integration
+* problems because of meta-data merge conflicts
+* working on different parts, but meta data are problematic
+
 #### Reverse engineering 
 * problems due different knowledge base
 * reverse engineering methods not known at the beginning
