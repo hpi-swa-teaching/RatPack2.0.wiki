@@ -28,7 +28,7 @@ Asking person if they understand our documentation (RatPack extern)
 
 
 #### code coverage
-- try t
+- try to increase
 - start ca. 60% (have a look)
 - now 73%
 - no UI testing
