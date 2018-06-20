@@ -1,6 +1,4 @@
-#### performance (evtl. automated)
-   * response time
-
+## We do:
 
 #### documentation
 Specify user group
@@ -13,7 +11,7 @@ Asking person if they understand our documentation (RatPack extern)
 
 - Add documentation for Pragmas (annotations)
 
-#### API documentation per release
+#### API documentation per release (noticed that "releases" are hard to use as releases because some API breaks where not documented -> wrote backward ) 
 - API breaks documentation
 - API breaks few as possible
 
@@ -34,4 +32,8 @@ Asking person if they understand our documentation (RatPack extern)
 - no UI testing
 - writing new tests for everything 
 
-(open source)
+## Other:
+#### open source
+#### performance (evtl. automated)
+   * response time
+
